@@ -21,6 +21,11 @@ Why it works: <what makes this approach acceptable too>
 
 Why it is bad: <the specific failures — tone, facts, format, judgment>
 
+## Edge cases (when inputs are incomplete or ambiguous)
+
+- <missing fact or conflicting input>: <what a good output does instead of guessing>
+- <borderline 3 vs 4 call>: <what separates "good enough" from "send back">
+
 ## Checklist distilled from the examples
 
 - <rule the examples imply>

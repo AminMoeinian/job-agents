@@ -7,7 +7,7 @@ human sees it. The producing agent never approves its own output.
 
 - The task and its inputs
 - The agent's `job.md` (mission, prohibitions, approval gates)
-- The agent's `good.md` (examples and checklist)
+- The agent's `good.md` (examples, edge cases, and checklist)
 - The agent's `lessons.md` (past corrections)
 - The produced output
 
@@ -30,7 +30,7 @@ human sees it. The producing agent never approves its own output.
   agent; sending is always a human approval gate unless `job.md`
   explicitly says otherwise.
 - If the judge runs in the same context as the agent, label the review
-  as a same-context pass, not independent. Never claim independence
+  as a `same-context` pass, not `independent`. Never claim independence
   without a fresh context.
-- Record scores. A falling average means the spec or examples need work,
-  not louder prompting.
+- Record every score in `agents/<name>/scores.md`. A falling average means
+  the spec or examples need work, not louder prompting.

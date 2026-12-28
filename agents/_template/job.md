@@ -17,4 +17,5 @@
 - Read `good.md` and `lessons.md` before every task.
 - Read the `brain/` files listed under Reads before starting.
 - Output goes to the judge first, never straight to the human or outside.
+- Every judge result is logged in `scores.md`.
 - If inputs are missing or contradictory, stop and ask; do not guess.
